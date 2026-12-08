@@ -111,7 +111,7 @@ const Footer = () => {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-6 text-center sm:flex-row">
 
           <p className="text-sm text-gray-400">
-            © {currentYear} STEADY TECH & ENGINEERING SOLUTIONS.
+            © {currentYear} STEADY TECH.
             All rights reserved.
           </p>
 
